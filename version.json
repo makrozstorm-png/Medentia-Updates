@@ -1,8 +1,8 @@
 
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 3,
+  "versionName": "1.2",
   "downloadUrl": "https://makrozstorm.itch.io/megnosis-vademecum-clnico",
-  "releaseNotes": "Primera versión de Medicus.",
+  "releaseNotes": "• Laboratorio Clínico añadido.",
   "minimumSupportedVersionCode": 1
 }
